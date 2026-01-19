@@ -1,0 +1,24 @@
+1. 기본구조 제작
+- usesState로 메뉴 데이터 배열
+{id,name,price,category,image,rating,deliveryTime,text)
+
+-화면에 메뉴 목록 출력
+
+-header ui 구현
+
+2.  장바구니 추가 기능
+- 담기 버튼 클릭 시 장바구니에 추가
+
+3. 장바구니 수량 변경 기능
+- +,- 버튼으로 수량변경 가능하게
+
+4. 장바구니 삭제 기능
+- x버튼으로 삭제 
+
+5. 카테고리 필터 기능
+
+6.useMemo - 총 금액 / 수량 계산
+
+7. 주문 완료 모달 만들기
+
+http://naweatmik.github.io/cart/
